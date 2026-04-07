@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1024" role="img" aria-label="Stylized earth texture">
+  <defs>
+    <linearGradient id="ocean" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06101f" />
+      <stop offset="48%" stop-color="#10345a" />
+      <stop offset="100%" stop-color="#06101a" />
+    </linearGradient>
+    <linearGradient id="oceanGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38d6c8" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#38d6c8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="land" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#80f5d3" />
+      <stop offset="50%" stop-color="#28c7b3" />
+      <stop offset="100%" stop-color="#0f7f86" />
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="128" height="128" patternUnits="userSpaceOnUse">
+      <path d="M128 0H0V128" fill="none" stroke="#d9fbf6" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="2048" height="1024" fill="url(#ocean)" />
+  <rect width="2048" height="1024" fill="url(#grid)" />
+  <ellipse cx="1024" cy="420" rx="860" ry="260" fill="url(#oceanGlow)" />
+
+  <g fill="url(#land)" filter="url(#softGlow)">
+    <path d="M180 232l78-24 96 18 64 52 58 14 46 58-24 46 34 76-48 70-96 20-66 52-104-20-64-54 18-72-54-40-10-72 40-76 62-48-24-50 38-50z" />
+    <path d="M446 650l96-26 76 26 42 62-6 80-50 68-44 102-78 24-64-44 12-94-36-82 16-70 36-46z" />
+    <path d="M770 222l106-36 118 18 44 42 76-10 74 40 96 18 42 42 92-8 74 34-16 54 58 54 4 68-80 56-58 76-72 22-112-10-114 12-70-42-76 18-78-36 20-60-44-38-6-82-64-74 8-88 78-76z" />
+    <path d="M1098 632l108-12 92 28 64 54-2 78-52 62-112 30-120-18-54-60 18-78 58-84z" />
+    <path d="M1366 232l82-30 68 22 56-24 112 12 98 58 26 86-54 64 26 60-50 72-88 24-58 46-108-10-66-56 22-84-48-88 18-78 64-74z" />
+    <path d="M1570 654l62-16 68 24 56 56 54 8 62 70-24 62-76 34-92-16-56-64-64-20-36-64 8-74 38-36z" />
+  </g>
+
+  <g fill="none" stroke="#d9fbf6" stroke-opacity="0.07" stroke-width="2">
+    <path d="M0 256h2048" />
+    <path d="M0 512h2048" />
+    <path d="M0 768h2048" />
+    <path d="M512 0v1024" />
+    <path d="M1024 0v1024" />
+    <path d="M1536 0v1024" />
+  </g>
+</svg>
